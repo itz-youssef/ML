@@ -1,5 +1,7 @@
 # FlyRank ML Internship — Starter Repo
 
+> **Portfolio context:** This repository is a working copy of the FlyRank ML Internship starter. The supplied reference pipeline, anonymized sample data, example reports and assignment scaffolding are provided by the program; they are not independently authored project results. Individual experiments and capstone work belong in [`work/`](work/). The original program instructions below are preserved.
+
 **Applied Search Intelligence: Google Search Ranking & Discoverability**
 
 This is the starting point for the FlyRank ML Internship. You **clone it into your own public
